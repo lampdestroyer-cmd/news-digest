@@ -1,119 +1,127 @@
 {
     "id":  "2026-12-08-evening",
-    "label":  "Выпуск 8 декабря 2026, обновлён 18:17 МСК",
-    "generated":  "2026-12-08T18:17:00+03:00",
+    "label":  "Вечерний выпуск, 8 декабря 2026, 19:00 МСК",
+    "generated":  "2026-12-08T19:00:00+03:00",
     "items":  [
                   {
                       "topic":  "Политика",
-                      "title":  "Ультраправые впервые возглавили федеральную землю в Германии",
-                      "summary":  "Парламент Саксонии-Анхальт избрал представителя «Альтернативы для Германии» Ульриха Зигмунда главой регионального правительства. Партия впервые в истории возглавит одну из земель. Канцлер назвал это «глубоким поворотным моментом».",
+                      "title":  "Лидера азербайджанской оппозиции Керимли приговорили к 17 годам",
+                      "summary":  "Али Керимли осуждён по обвинению в попытке госпереворота. Суд посчитал его сообщником бывшего главу президентской администрации, при котором власти преследовали оппозицию.",
                       "source":  "BBC Русская служба",
-                      "link":  "https://www.bbc.com/russian/articles/ckeq4pxz1058o",
-                      "image":  "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/642c/live/01ab97f0-f2f8-11f1-99b6-a35a62fa4264.jpg"
+                      "link":  "https://www.bbc.com/russian/articles/cq8089v0zg8do",
+                      "image":  "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/7a35/live/8b639640-f30d-11f1-88b9-059a8c8889e3.jpg"
                   },
                   {
                       "topic":  "Политика",
-                      "title":  "Зеленский: Россия хочет привлечь ещё 50 тысяч военных из КНДР",
-                      "summary":  "По словам Зеленского, 10 тысяч военнослужащих КНДР уже прошли подготовку в России и вернулись домой. Москва планирует привлечь ещё 50 тысяч военных из Пхеньяна для расширения географии войны.",
-                      "source":  "DW",
-                      "link":  "https://www.dw.com/ru/зеленский-россия-хочет-привлечь-еще-50-000-военных-из-северной-кореи/a-80167692",
-                      "image":  "https://static.dw.com/image/80164281_6.jpg"
-                  },
-                  {
-                      "topic":  "Политика",
-                      "title":  "В РФ готовят поправки, чтобы Набиуллина осталась главой ЦБ",
-                      "summary":  "Власти подготовили поправки, которые могут снять ограничение на число сроков главы Банка России. По данным Reuters, это позволит Эльвире Набиуллиной сохранить пост после 2027 года.",
-                      "source":  "DW",
-                      "link":  "https://www.dw.com/ru/reuters-в-рф-готовят-поправки-чтобы-набиуллина-осталась-главой-цб/a-80167509",
-                      "image":  "https://static.dw.com/image/68097031_6.jpg"
-                  },
-                  {
-                      "topic":  "Политика",
-                      "title":  "Госдума разрешила списывать до 10 млн рублей долгов тем, кто заключил контракт с Минобороны",
-                      "summary":  "Закон принят сразу во втором и третьем чтениях. Он позволяет россиянам, заключившим контракт с Минобороны, списывать долги до 10 миллионов рублей.",
+                      "title":  "Елена Лазарчик освобождена при посредничестве США",
+                      "summary":  "Активистка «Европейской Беларуси», арестованная в 2021 году по политическим статьям, входит в число заключённых, освобождение которых удалось добиться США. Катерина Гордеева поговорила с ней.",
                       "source":  "Meduza",
-                      "link":  "https://meduza.io/news/2026/12/08/gosduma-razreshila-spisyvat-do-desyati-millionov-rubley-dolgov-rossiyanam-kotorye-zaklyuchili-kontrakt-s-minoborony",
-                      "image":  "https://meduza.io/imgly/share/1796739577/news/2026/12/08/gosduma-razreshila-spisyvat-do-desyati-millionov-rubley-dolgov-rossiyanam-kotorye-zaklyuchili-kontrakt-s-minoborony"
+                      "link":  "https://meduza.io/feature/2026/12/08/elena-lazarchik-belorusskaya-politzaklyuchennaya-kotoruyu-udalos-osvobodit-pri-posrednichestve-ssha-katerina-gordeeva-s-ney-pogovorila",
+                      "image":  "https://meduza.io/imgly/share/1796745019/feature/2026/12/08/elena-lazarchik-belorusskaya-politzaklyuchennaya-kotoruyu-udalos-osvobodit-pri-posrednichestve-ssha-katerina-gordeeva-s-ney-pogovorila"
                   },
                   {
                       "topic":  "Политика",
-                      "title":  "В рязанской деревне обрушился трёхэтажный жилой дом",
-                      "summary":  "1 декабря в Насурово обрушился дом. По данным властей региона, погибли четыре человека, ещё один пропал без вести. Есть версия, что на дом упал военный самолёт.",
+                      "title":  "Госдума призвала Европарламент расследовать фейковый разговор Макрона и Бернэма",
+                      "summary":  "Госдума приняла обращение к Европарламенту и парламентам стран ЕС. В нём говорится о фейковой стенограмме разговора премьера Великобритании Энди Бернэма и президента Франции Эммануэля Макрона.",
                       "source":  "Meduza",
-                      "link":  "https://meduza.io/feature/2026/12/08/1-dekabrya-v-ryazanskoy-derevne-nasurovo-obrushilsya-zhiloy-dom-vlasti-nazvali-chislo-pogibshih-tolko-na-sedmoy-den-est-versiya-chto-na-dom-upal-voennyy-samolet",
-                      "image":  "https://meduza.io/imgly/share/1796734889/feature/2026/12/08/1-dekabrya-v-ryazanskoy-derevne-nasurovo-obrushilsya-zhiloy-dom-vlasti-nazvali-chislo-pogibshih-tolko-na-sedmoy-den-est-versiya-chto-na-dom-upal-voennyy-samolet"
+                      "link":  "https://meduza.io/news/2026/12/08/gosduma-prinyala-obraschenie-k-parlamentam-evropy-s-prizyvom-rassledovat-feykovyy-razgovor-makrona-i-bernema",
+                      "image":  "https://meduza.io/imgly/share/1796743655/news/2026/12/08/gosduma-prinyala-obraschenie-k-parlamentam-evropy-s-prizyvom-rassledovat-feykovyy-razgovor-makrona-i-bernema"
+                  },
+                  {
+                      "topic":  "Политика",
+                      "title":  "Военкоматы снова ставят на учёт уехавших россиян",
+                      "summary":  "Некоторые россияне, живущие за границей, получили повестки после поездок в Россию. О нескольких таких случаях сообщила «Школа призывника».",
+                      "source":  "Meduza",
+                      "link":  "https://meduza.io/cards/voenkomaty-nachali-zanovo-stavit-na-uchet-rossiyan-kotorye-zhivut-za-granitsey-nekotorye-poluchili-povestki-posle-poezdok-v-rf",
+                      "image":  "https://meduza.io/imgly/share/1796744626/cards/voenkomaty-nachali-zanovo-stavit-na-uchet-rossiyan-kotorye-zhivut-za-granitsey-nekotorye-poluchili-povestki-posle-poezdok-v-rf"
+                  },
+                  {
+                      "topic":  "Политика",
+                      "title":  "Вслед за Джараховым отменяют других блогеров за шутки о насилии",
+                      "summary":  "В соцсетях началось обсуждение шуток российских блогеров и комиков о женщинах и насилии над ними. Под волну отмены попали Эльдар Джарахов, Амиран Сардаров и другие.",
+                      "source":  "Meduza",
+                      "link":  "https://meduza.io/feature/2026/12/08/vsled-za-dzharahovym-v-rossii-otmenyayut-i-drugih-blogerov-za-istorii-i-shutki-o-seksualizirovannom-nasilii",
+                      "image":  "https://meduza.io/imgly/share/1796745490/feature/2026/12/08/vsled-za-dzharahovym-v-rossii-otmenyayut-i-drugih-blogerov-za-istorii-i-shutki-o-seksualizirovannom-nasilii"
                   },
                   {
                       "topic":  "Финансы и бизнес",
-                      "title":  "ЦБ оставил официальный курс доллара на 9 декабря ниже 84 рублей",
-                      "summary":  "Официальные курсы доллара и евро используются, в том числе, для расчётов по контрактам на срочном рынке Мосбиржи.",
-                      "source":  "РБК",
-                      "link":  "https://www.rbc.ru/quote/08/12/2026/6b17b21c753e932f76f66d31",
-                      "image":  "https://s0.rbk.ru/v6_top_pics/media/img/5/33/197967230259335.jpeg"
-                  },
-                  {
-                      "topic":  "Финансы и бизнес",
-                      "title":  "Фоновая музыка в ТЦ может обернуться иском",
-                      "summary":  "Средняя сумма иска Российского авторского общества к бизнесу — около 300 тысяч рублей. С начала года суды рассмотрели более 1200 дел о незаконном использовании музыки.",
-                      "source":  "РБК",
-                      "link":  "https://www.rbc.ru/radio/08/12/2026/6b181a9eeba7141f993f18de",
-                      "image":  null
-                  },
-                  {
-                      "topic":  "Финансы и бизнес",
-                      "title":  "Пользователи Max смогут покупать товары из публикаций авторов каналов",
-                      "summary":  "В мессенджере Max появится возможность покупать товары прямо из публикаций авторов каналов.",
+                      "title":  "Импорт российских удобрений в США вырос почти на 22%",
+                      "summary":  "По данным Ведомостей, США в последнее время заметно увеличили закупки российских удобрений.",
                       "source":  "Ведомости",
-                      "link":  "https://www.vedomosti.ru/technology/news/2026/12/08/1419048-polzovateli-max",
-                      "image":  "https://cdn5.vedomosti.ru/image/2026/9i/127vaa/normal-1dj5.jpg"
+                      "link":  "https://www.vedomosti.ru/business/news/2026/12/08/1419070-import-rossiiskih-udobrenii",
+                      "image":  "https://cdn5.vedomosti.ru/image/2026/9i/14ep25/normal-1gda.jpg"
                   },
                   {
                       "topic":  "Финансы и бизнес",
-                      "title":  "Социальные сети запретят детям до 16 лет с мая",
+                      "title":  "Нефть Brent подорожала выше $90 за баррель",
+                      "summary":  "Цена на нефть Brent поднялась выше $90 за баррель. Подробности — в материале Ведомостей.",
+                      "source":  "Ведомости",
+                      "link":  "https://www.vedomosti.ru/investments/news/2026/12/08/1419063-tsena-brent",
+                      "image":  "https://cdn5.vedomosti.ru/image/2026/9i/13tquf/normal-1fm4.jpg"
+                  },
+                  {
+                      "topic":  "Финансы и бизнес",
+                      "title":  "«Стучите громче!»: на курьерские компании могут ввести строгие правила",
+                      "summary":  "Регулятор Ofcom считает, что слишком многие клиенты сталкиваются с проблемами при доставке посылок.",
+                      "source":  "BBC Business",
+                      "link":  "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
+                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg"
+                  },
+                  {
+                      "topic":  "Финансы и бизнес",
+                      "title":  "Nvidia заключила «неофициальное» соглашение с Китаем",
+                      "summary":  "Главный юрист Nvidia Тим Тетер отвечал в Конгрессе на вопросы об условиях, которые компания согласовала при покупке израильской фирмы.",
+                      "source":  "BBC Business",
+                      "link":  "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
+                  },
+                  {
+                      "topic":  "Финансы и бизнес",
+                      "title":  "Соцсети запретят детям до 16 лет с мая",
                       "summary":  "По оценке правительства Великобритании, под запрет могут попасть около 200 сервисов, включая YouTube, Facebook, Instagram, Snapchat и TikTok.",
                       "source":  "BBC Business",
                       "link":  "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
                       "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg"
                   },
                   {
-                      "topic":  "Финансы и бизнес",
-                      "title":  "Консерваторы обещают отменить гербовый сбор на акции для большинства компаний",
-                      "summary":  "План поддержала Лондонская фондовая биржа, но на самые крупные компании он поначалу не распространится.",
-                      "source":  "BBC Business",
-                      "link":  "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
-                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg"
-                  },
-                  {
-                      "topic":  "Финансы и бизнес",
-                      "title":  "Nvidia заключила «неофициальное» соглашение с Китаем",
-                      "summary":  "Главный юрист Nvidia Тим Тетер отвечал в Конгрессе на вопросы об условиях, на которых компания согласилась при покупке израильской фирмы.",
-                      "source":  "BBC Business",
-                      "link":  "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
+                      "topic":  "Мир",
+                      "title":  "Ультраправые впервые возглавили федеральную землю в Германии",
+                      "summary":  "Парламент Саксонии-Анхальт избрал представителя «Альтернативы для Германии» Ульриха Зигмунда главой регионального правительства. Канцлер назвал это «глубоким поворотным моментом».",
+                      "source":  "BBC World",
+                      "link":  "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
                   },
                   {
                       "topic":  "Мир",
-                      "title":  "Пентагон готовится вывести войска из Европы, если правительство США уйдёт в шатдаун",
-                      "summary":  "Так планируют надавить на демократов и республиканцев, чтобы договориться о бюджете до 11 декабря. В Пентагоне также готовят приостановку помощи Украине.",
+                      "title":  "Пентагон готовится вывести войска из Европы и остановить помощь Украине при шатдауне",
+                      "summary":  "Так планируют надавить на демократов и республиканцев, чтобы договориться о бюджете до 11 декабря.",
                       "source":  "BBC World",
                       "link":  "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
                       "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg"
                   },
                   {
                       "topic":  "Мир",
-                      "title":  "Минобороны сообщило об ударах по эстакаде Днепровской ГЭС",
-                      "summary":  "Ведомство России сообщило об ударах по эстакаде Днепровской ГЭС.",
-                      "source":  "Ведомости",
-                      "link":  "https://www.vedomosti.ru/politics/news/2026/12/08/1419045-ob-udarah",
-                      "image":  "https://cdn5.vedomosti.ru/image/2026/9i/120zwb/normal-1da7.jpg"
+                      "title":  "Мэр Канна Давид Лиснар бросает вызов лидерам президентской гонки во Франции",
+                      "summary":  "Лиснар оспаривает позиции двух лидеров: от крайне правых и крайне левых. Выборы пройдут весной.",
+                      "source":  "BBC World",
+                      "link":  "https://www.bbc.co.uk/news/articles/cr930x87qz7go",
+                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg"
                   },
                   {
                       "topic":  "Мир",
-                      "title":  "Два года после Асада: оптимизм уступает реализму в Сирии",
-                      "summary":  "Страна стала стабильнее и безопаснее, но многие сирийцы говорят, что жить стало тяжелее, чем при Асадах.",
+                      "title":  "Окасио-Кортес будет баллотироваться в Сенат в 2028 году",
+                      "summary":  "Она хочет сменить Чака Шумера, лидера демократов в Сенате, который объявил о скором уходе.",
                       "source":  "BBC World",
-                      "link":  "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
-                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg"
+                      "link":  "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99a1-253766e7ad8b.jpg"
+                  },
+                  {
+                      "topic":  "Мир",
+                      "title":  "Вспышка Эболы в ДР Конго: хаос после смерти 27-летнего пациента",
+                      "summary":  "Похоронная бригада приехала, но гроба не было. Реакция на смерть от Эболы в Демократической Республике Конго проверяет терпение людей.",
+                      "source":  "NPR",
+                      "link":  "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+                      "image":  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3556x2000+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7c%2F2a%2F0dc8e71c4188a36eff8e133e66fc%2Febola-burial-diptych.jpg"
                   },
                   {
                       "topic":  "Мир",
@@ -126,58 +134,90 @@
                   {
                       "topic":  "Мир",
                       "title":  "Верховный суд США рассмотрит дело о регистрации избирателей",
-                      "summary":  "Дело из Аризоны проверяет, насколько штаты могут чистить списки избирателей и требовать документы о гражданстве при регистрации.",
+                      "summary":  "Дело из Аризоны касается того, насколько штаты могут чистить списки избирателей и требовать документы о гражданстве при регистрации.",
                       "source":  "NPR",
                       "link":  "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
-                      "image":  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4839x2722+0+180/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2Fb0%2F7224feff4839b02fccf7ecd41571%2Fap26307828749491.jpg"
-                  },
-                  {
-                      "topic":  "Мир",
-                      "title":  "Окасио-Кортес будет баллотироваться в Сенат в 2028 году",
-                      "summary":  "Объявление последовало после того, как лидер демократов в Сенате Чак Шумер сообщил, что уходит на покой.",
-                      "source":  "BBC World",
-                      "link":  "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
-                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99a1-253766e7ad8b.jpg"
+                      "image":  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3390x1907+0+177/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc2%2Ffe%2Ff747af18453f951745245d302fa3%2Fgettyimages-2300894874.jpg"
                   },
                   {
                       "topic":  "Технологии и ИИ",
-                      "title":  "109 тезисов о том, как ИИ меняет работу, компании и профессии",
-                      "summary":  "Автор собрал тезисы о том, как инструменты на базе ИИ меняют экономику: от AI-агентов как производственного актива до ситуации, когда работа перестаёт быть обязательной.",
+                      "title":  "DYMO 210D: что там внутри",
+                      "summary":  "Автор разбирает принтер DYMO 210D и проверяет, правда ли картриджи D1 можно купить за копейки на AliExpress.",
                       "source":  "Хабр",
-                      "link":  "https://habr.com/ru/articles/1117548/",
-                      "image":  "https://habrastorage.org/extt/38/f6/94/38f694fb5fd84535162bcd4619879da9.jpg"
+                      "link":  "https://habr.com/ru/articles/1113974/",
+                      "image":  "https://habrastorage.org/extt/05/ff/7e/05ff7e2d3bc28c7b27a2bbe23ecf5b65.jpg"
                   },
                   {
                       "topic":  "Технологии и ИИ",
-                      "title":  "Kyutai представила компактную модель мира",
-                      "summary":  "Модель SCWM отслеживает состояние сцены, а не тратит ресурсы на обработку видеопотока. По заявлению разработчиков, при 31 миллионе параметров она сопоставима с моделью в 618 миллионов.",
+                      "title":  "Пять ловушек PostgreSQL, в которых ошибаются даже опытные разработчики",
+                      "summary":  "Запрос может выполниться без ошибок и вернуть неверный результат. На пяти примерах разобрано, где поведение PostgreSQL расходится с ожиданиями разработчика.",
                       "source":  "Хабр",
-                      "link":  "https://habr.com/ru/companies/selectel/articles/1117516/",
-                      "image":  "https://habrastorage.org/extt/8d/dc/23/8ddc23fce45ba9fe39b980588e612265.jpg"
+                      "link":  "https://habr.com/ru/companies/otus/articles/1106840/",
+                      "image":  "https://habrastorage.org/extt/6d/c9/4c/6dc94ce976a816f99ff71d3fbed447d3.png"
                   },
                   {
                       "topic":  "Технологии и ИИ",
-                      "title":  "Операция Dark Poll: скрытая сеть поверх системы мониторинга Zabbix",
-                      "summary":  "Исследователи описали, как группа APT10051 с помощью ZabLoader построила скрытую mesh-сеть на базе Zabbix. Такую активность легко принять за обычные процессы администрирования.",
+                      "title":  "ИИ-агент и Vaultwarden: как не отдавать агенту ключи от паролей",
+                      "summary":  "Автор дал ИИ-агенту доступ к одной коллекции паролей в Vaultwarden и рассказывает, почему отказался от bw serve.",
                       "source":  "Хабр",
-                      "link":  "https://habr.com/ru/companies/pt/articles/1117360/",
-                      "image":  "https://habrastorage.org/extt/1c/d8/b0/1cd8b0d840a8d03d4f51cbe213f1bb38.png"
+                      "link":  "https://habr.com/ru/articles/1117554/",
+                      "image":  "https://habr.com/share/publication/1117554/f45cdb29d06fcc248ba50b094a41613f/"
+                  },
+                  {
+                      "topic":  "Технологии и ИИ",
+                      "title":  "Свой флоу для Claude Code: спека, TDD и ревью",
+                      "summary":  "Автор описывает открытый плагин agentic-sdd-flow для Claude Code: спецификация, тесты, проверка находок ревью и сколько всё это стоит в токенах.",
+                      "source":  "Хабр",
+                      "link":  "https://habr.com/ru/articles/1117546/",
+                      "image":  "https://habrastorage.org/extt/fe/11/57/fe11575a545cf867b42d1923c143e9a0.png"
+                  },
+                  {
+                      "topic":  "Наука и космос",
+                      "title":  "Туманность Киля в снимке телескопа Roman",
+                      "summary":  "Астрономическая картина дня: комплекс туманности Киля, снятый телескопом Nancy Grace Roman.",
+                      "source":  "NASA",
+                      "link":  "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+                      "image":  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1024\u0026h=637\u0026fit=clip"
+                  },
+                  {
+                      "topic":  "Наука и космос",
+                      "title":  "Река Сент-Джонс во Флориде поднялась до рекордных уровней",
+                      "summary":  "Два раунда сильных ноябрьских дождей подняли медленно стекающую реку до рекордных высот.",
+                      "source":  "NASA",
+                      "link":  "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+                      "image":  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720\u0026h=480\u0026fit=clip"
                   },
                   {
                       "topic":  "Наука и космос",
                       "title":  "NASA показало первые снимки телескопа Nancy Grace Roman",
-                      "summary":  "Семь новых снимков показывают, как телескоп может быстро обследовать небо в высоком разрешении. Их представили на ежегодной встрече Американского геофизического союза в Сан-Франциско.",
+                      "summary":  "Семь новых кадров показывают, как телескоп может быстро обследовать небо в высоком разрешении. Их представили на встрече Американского геофизического союза в Сан-Франциско.",
                       "source":  "NASA",
                       "link":  "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
                       "image":  "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg"
                   },
                   {
                       "topic":  "Наука и космос",
-                      "title":  "Телескоп Roman показал центр Млечного Пути",
-                      "summary":  "Новый снимок показывает участок Млечного Пути, где находится массивная чёрная дыра. Это пример того, что телескоп сможет снимать в будущих обзорах в поиске планет.",
+                      "title":  "Roman снял Туманность Ориона: звездообразование по всей туманности",
+                      "summary":  "Новый снимок показывает, как телескоп дополняет предыдущие детальные кадры и открывает всю туманность с высоким разрешением.",
                       "source":  "NASA",
-                      "link":  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-                      "image":  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=926\u0026h=1024\u0026fit=clip"
+                      "link":  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+                      "image":  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=979\u0026h=1024\u0026fit=clip"
+                  },
+                  {
+                      "topic":  "Спорт",
+                      "title":  "McLaren делает ставку на молодёжь: 16-летний Дрис ван Лангендонк",
+                      "summary":  "McLaren ориентируется на молодых гонщиков, и 16-летний Дрис ван Лангендонк, по мнению команды, — вероятный кандидат в Формулу-1.",
+                      "source":  "BBC Sport F1",
+                      "link":  "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o",
+                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7476/live/c25656a0-f2fa-11f1-b2f5-7586a7efd2e4.jpg"
+                  },
+                  {
+                      "topic":  "Спорт",
+                      "title":  "Хэмилтон и Леклер: вопрос, который висит над Ferrari",
+                      "summary":  "Противостояние Хэмилтона и Леклера в Ferrari пока не выявило явного лидера. Смогут ли они работать на команду?",
+                      "source":  "BBC Sport F1",
+                      "link":  "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o",
+                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3768/live/18fa39f0-f255-11f1-ab47-41c52e61b6df.jpg"
                   },
                   {
                       "topic":  "Спорт",
@@ -189,19 +229,11 @@
                   },
                   {
                       "topic":  "Спорт",
-                      "title":  "Ферстаппен завершил сезон сильной гонкой",
-                      "summary":  "Год в Формуле-1 принадлежал Кими Антонелли, но финал сезона в Абу-Даби напомнил, что Ферстаппен остаётся одним из лучших пилотов своего поколения.",
+                      "title":  "Ферстаппен завершил сезон одной из лучших гонок",
+                      "summary":  "Год принадлежал Кими Антонелли, но финал в Абу-Даби напомнил, что Ферстаппен остаётся одним из лучших пилотов своего поколения.",
                       "source":  "BBC Sport F1",
                       "link":  "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o",
                       "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ec5e/live/11c718e0-f1a3-11f1-b840-d5fc1d3f36fd.jpg"
-                  },
-                  {
-                      "topic":  "Спорт",
-                      "title":  "Хэмилтон и Леклер: вопрос, который висит над Ferrari",
-                      "summary":  "Внутренняя борьба Хэмилтона и Леклера пока не выявила явного лидера. Смогут ли они работать на команду?",
-                      "source":  "BBC Sport F1",
-                      "link":  "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o",
-                      "image":  "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3768/live/18fa39f0-f255-11f1-ab47-41c52e61b6df.jpg"
                   },
                   {
                       "topic":  "Компьютерные игры",
@@ -214,7 +246,7 @@
                   {
                       "topic":  "Компьютерные игры",
                       "title":  "7 Days to Die: бандиты появятся в начале 2027 года",
-                      "summary":  "Разработчики сообщили, что функция «Бандиты» выйдет в начале 2027 года. Сейчас её дорабатывают по итогам обширного плейтестинга, чтобы она соответствовала ожиданиям игроков.",
+                      "summary":  "Разработчики сообщили, что функция «Бандиты» выйдет в начале 2027 года. Сейчас её дорабатывают по итогам обширного плейтестинга.",
                       "source":  "7 Days to Die (Steam)",
                       "link":  "https://store.steampowered.com/news/app/251570",
                       "image":  "https://clan.fastly.steamstatic.com/images/5383109/11eebe7cafa34e4f5112973c896cd253003a0a20.png"
@@ -222,18 +254,18 @@
                   {
                       "topic":  "Компьютерные игры",
                       "title":  "Marvel Rivals: патч 3 декабря с новыми скинами",
-                      "summary":  "Патч вышел 3 декабря в 09:00 UTC, без простоя серверов. В нём набор Chronal Flare для Человека-Факела, новые облики для Шторм и другой контент.",
+                      "summary":  "Патч вышел 3 декабря в 09:00 UTC без простоя серверов. В нём набор Chronal Flare для Человека-Факела, новые облики для Шторм и другой контент.",
                       "source":  "Marvel Rivals (Steam)",
                       "link":  "https://store.steampowered.com/news/app/2767030",
                       "image":  "https://clan.akamai.steamstatic.com/images/44948917/89a5a89c2e388d5f5cd1a3dfcfe338fc7c3e594e.png"
                   },
                   {
                       "topic":  "Компьютерные игры",
-                      "title":  "Project Zomboid: вышла вторая сборка-кандидат 42.23.0",
-                      "summary":  "4 декабря вышла предварительная версия 42.23.0 RC2 для бета-ветки. Перед финальным релизом игроки могут протестировать изменения и сообщить о багах.",
+                      "title":  "Project Zomboid: вышла сборка 42.23.0 для тестирования",
+                      "summary":  "Предрелизная сборка меняет работу модов: им выделили отдельное хранилище ModStorage. Изменение затронет часть модов, поэтому моддерам дали время на обновление.",
                       "source":  "Project Zomboid (Steam)",
                       "link":  "https://store.steampowered.com/news/app/108600",
-                      "image":  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497"
+                      "image":  "https://clan.fastly.steamstatic.com/images/4460946/660bc7663c13b4a41ed0b8d630ca4b67cc9b0937.png"
                   }
               ]
 }

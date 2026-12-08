@@ -5,7 +5,7 @@ $client = New-Object System.Net.WebClient
 $client.Headers["User-Agent"] = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"
 $client.Encoding = [Text.Encoding]::UTF8
 $data = Get-Content $Path -Raw -Encoding UTF8 | ConvertFrom-Json
-$list = if ($data.items) { $data.items } else { $data }
+$list = if ($data -is [array]) { $data } else { $data.items }
 $found = 0
 foreach ($item in $list) {
   if ($item.image) { continue }
