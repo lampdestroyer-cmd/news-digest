@@ -4,26 +4,141 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Новостная сводка</title>
+<meta name="description" content="Новости по политике, автомобилям, финансам, миру, технологиям, науке и спорту. Выпуски в 6:00 и 19:00 МСК.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
-<header>
-<h1>Новостная сводка</h1>
-<p>Выпуски выходят в 6:00 и 19:00 по Москве</p>
-</header>
+  <header class="hero">
+    <h1>Новостная сводка</h1>
+    <p>Главное за последние 12 часов. Выпуски в 6:00 и 19:00 по Москве.</p>
+  </header>
 
-<section>
-<h2>Последний выпуск</h2>
-<p><a href="evening-2026-12-08.html">Вечерний выпуск, 8 декабря 2026 (пробный)</a></p>
-</section>
+  <div class="toolbar">
+    <div class="chips" id="chips"></div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Поиск по новостям">
+      <select id="issue"></select>
+    </div>
+  </div>
 
-<section>
-<h2>Архив</h2>
-<ul class="archive">
-<li><a href="evening-2026-12-08.html">8 декабря 2026, вечер (пробный)</a></li>
-</ul>
-</section>
+  <main class="grid" id="grid">
+    <div class="empty">Загружаем новости…</div>
+  </main>
+
+  <footer id="footer"></footer>
 </div>
+
+<script>
+(function () {
+  var state = { items: [], topic: "Все", query: "" };
+  var grid = document.getElementById("grid");
+  var chips = document.getElementById("chips");
+  var search = document.getElementById("search");
+  var issueSelect = document.getElementById("issue");
+  var footer = document.getElementById("footer");
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function topicsOf(items) {
+    var seen = [];
+    items.forEach(function (i) { if (seen.indexOf(i.topic) < 0) seen.push(i.topic); });
+    return seen;
+  }
+
+  function renderChips() {
+    var topics = ["Все"].concat(topicsOf(state.items));
+    chips.innerHTML = topics.map(function (t) {
+      return '<button class="chip' + (t === state.topic ? " active" : "") + '" data-topic="' + esc(t) + '">' + esc(t) + "</button>";
+    }).join("");
+  }
+
+  function visibleItems() {
+    var q = state.query.trim().toLowerCase();
+    return state.items.filter(function (i) {
+      var topicOk = state.topic === "Все" || i.topic === state.topic;
+      var textOk = !q || (i.title + " " + i.summary + " " + i.source).toLowerCase().indexOf(q) >= 0;
+      return topicOk && textOk;
+    });
+  }
+
+  function card(item, index) {
+    var featured = index === 0 && state.topic === "Все" && !state.query;
+    var letter = esc((item.topic || "?").charAt(0));
+    var thumb = item.image
+      ? '<img src="' + esc(item.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.innerHTML=\'<div class=&quot;letter&quot;>' + letter + '</div>\'">'
+      : '<div class="letter">' + letter + "</div>";
+    return '' +
+      '<article class="card' + (featured ? " featured" : "") + '">' +
+        '<div class="thumb">' + thumb + '<span class="badge">' + esc(item.topic) + "</span></div>" +
+        '<div class="body">' +
+          "<h3>" + esc(item.title) + "</h3>" +
+          "<p>" + esc(item.summary) + "</p>" +
+          '<div class="foot"><span>' + esc(item.source) + '</span><a href="' + esc(item.link) + '" target="_blank" rel="noopener">Читать →</a></div>' +
+        "</div>" +
+      "</article>";
+  }
+
+  function render() {
+    var items = visibleItems();
+    if (!items.length) {
+      grid.innerHTML = '<div class="empty">Ничего не найдено. Попробуйте другой запрос или тему.</div>';
+      return;
+    }
+    grid.innerHTML = items.map(card).join("");
+  }
+
+  chips.addEventListener("click", function (e) {
+    var btn = e.target.closest(".chip");
+    if (!btn) return;
+    state.topic = btn.getAttribute("data-topic");
+    renderChips();
+    render();
+  });
+
+  search.addEventListener("input", function () {
+    state.query = search.value;
+    render();
+  });
+
+  issueSelect.addEventListener("change", function () {
+    loadIssue(issueSelect.value);
+  });
+
+  function loadIssue(file) {
+    grid.innerHTML = '<div class="empty">Загружаем выпуск…</div>';
+    fetch(file, { cache: "no-cache" })
+      .then(function (r) { return r.json(); })
+      .then(function (issue) {
+        state.items = issue.items || [];
+        state.topic = "Все";
+        state.query = "";
+        search.value = "";
+        renderChips();
+        render();
+        footer.textContent = issue.label + " · обновлено " + new Date().toLocaleString("ru-RU");
+      })
+      .catch(function () {
+        grid.innerHTML = '<div class="empty">Не удалось загрузить выпуск.</div>';
+      });
+  }
+
+  fetch("data/issues.json", { cache: "no-cache" })
+    .then(function (r) { return r.json(); })
+    .then(function (issues) {
+      issueSelect.innerHTML = issues.map(function (i) {
+        return '<option value="' + esc(i.file) + '">' + esc(i.label) + "</option>";
+      }).join("");
+      if (issues.length) loadIssue(issues[0].file);
+    })
+    .catch(function () {
+      grid.innerHTML = '<div class="empty">Не удалось загрузить список выпусков.</div>';
+    });
+})();
+</script>
 </body>
 </html>
