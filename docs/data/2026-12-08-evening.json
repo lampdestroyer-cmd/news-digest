@@ -17,7 +17,7 @@
                       "summary":  "По словам Зеленского, 10 тысяч военнослужащих КНДР уже прошли подготовку в России и вернулись домой. Москва планирует привлечь ещё 50 тысяч военных из Пхеньяна для расширения географии войны.",
                       "source":  "DW",
                       "link":  "https://www.dw.com/ru/зеленский-россия-хочет-привлечь-еще-50-000-военных-из-северной-кореи/a-80167692",
-                      "image":  null
+                      "image":  "https://static.dw.com/image/80164281_6.jpg"
                   },
                   {
                       "topic":  "Политика",
@@ -25,7 +25,7 @@
                       "summary":  "Власти подготовили поправки, которые могут снять ограничение на число сроков главы Банка России. По данным Reuters, это позволит Эльвире Набиуллиной сохранить пост после 2027 года.",
                       "source":  "DW",
                       "link":  "https://www.dw.com/ru/reuters-в-рф-готовят-поправки-чтобы-набиуллина-осталась-главой-цб/a-80167509",
-                      "image":  null
+                      "image":  "https://static.dw.com/image/68097031_6.jpg"
                   },
                   {
                       "topic":  "Политика",
@@ -33,7 +33,7 @@
                       "summary":  "Закон принят сразу во втором и третьем чтениях. Он позволяет россиянам, заключившим контракт с Минобороны, списывать долги до 10 миллионов рублей.",
                       "source":  "Meduza",
                       "link":  "https://meduza.io/news/2026/12/08/gosduma-razreshila-spisyvat-do-desyati-millionov-rubley-dolgov-rossiyanam-kotorye-zaklyuchili-kontrakt-s-minoborony",
-                      "image":  null
+                      "image":  "https://meduza.io/imgly/share/1796739577/news/2026/12/08/gosduma-razreshila-spisyvat-do-desyati-millionov-rubley-dolgov-rossiyanam-kotorye-zaklyuchili-kontrakt-s-minoborony"
                   },
                   {
                       "topic":  "Политика",
@@ -41,7 +41,7 @@
                       "summary":  "1 декабря в Насурово обрушился дом. По данным властей региона, погибли четыре человека, ещё один пропал без вести. Есть версия, что на дом упал военный самолёт.",
                       "source":  "Meduza",
                       "link":  "https://meduza.io/feature/2026/12/08/1-dekabrya-v-ryazanskoy-derevne-nasurovo-obrushilsya-zhiloy-dom-vlasti-nazvali-chislo-pogibshih-tolko-na-sedmoy-den-est-versiya-chto-na-dom-upal-voennyy-samolet",
-                      "image":  null
+                      "image":  "https://meduza.io/imgly/share/1796734889/feature/2026/12/08/1-dekabrya-v-ryazanskoy-derevne-nasurovo-obrushilsya-zhiloy-dom-vlasti-nazvali-chislo-pogibshih-tolko-na-sedmoy-den-est-versiya-chto-na-dom-upal-voennyy-samolet"
                   },
                   {
                       "topic":  "Финансы и бизнес",
@@ -121,7 +121,7 @@
                       "summary":  "Многие выражают обеспокоенность расовой дискриминацией и безопасностью в США. Азиатские звёзды кино выразили соболезнования.",
                       "source":  "NPR",
                       "link":  "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-                      "image":  null
+                      "image":  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x4860+0+450/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2F60%2F03c3684a48d3800097de3a13b6dd%2Fap26341686091986.jpg"
                   },
                   {
                       "topic":  "Мир",
@@ -129,7 +129,7 @@
                       "summary":  "Дело из Аризоны проверяет, насколько штаты могут чистить списки избирателей и требовать документы о гражданстве при регистрации.",
                       "source":  "NPR",
                       "link":  "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
-                      "image":  null
+                      "image":  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4839x2722+0+180/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2Fb0%2F7224feff4839b02fccf7ecd41571%2Fap26307828749491.jpg"
                   },
                   {
                       "topic":  "Мир",
@@ -145,7 +145,7 @@
                       "summary":  "Автор собрал тезисы о том, как инструменты на базе ИИ меняют экономику: от AI-агентов как производственного актива до ситуации, когда работа перестаёт быть обязательной.",
                       "source":  "Хабр",
                       "link":  "https://habr.com/ru/articles/1117548/",
-                      "image":  null
+                      "image":  "https://habrastorage.org/extt/38/f6/94/38f694fb5fd84535162bcd4619879da9.jpg"
                   },
                   {
                       "topic":  "Технологии и ИИ",
@@ -153,7 +153,7 @@
                       "summary":  "Модель SCWM отслеживает состояние сцены, а не тратит ресурсы на обработку видеопотока. По заявлению разработчиков, при 31 миллионе параметров она сопоставима с моделью в 618 миллионов.",
                       "source":  "Хабр",
                       "link":  "https://habr.com/ru/companies/selectel/articles/1117516/",
-                      "image":  null
+                      "image":  "https://habrastorage.org/extt/8d/dc/23/8ddc23fce45ba9fe39b980588e612265.jpg"
                   },
                   {
                       "topic":  "Технологии и ИИ",
@@ -161,7 +161,7 @@
                       "summary":  "Исследователи описали, как группа APT10051 с помощью ZabLoader построила скрытую mesh-сеть на базе Zabbix. Такую активность легко принять за обычные процессы администрирования.",
                       "source":  "Хабр",
                       "link":  "https://habr.com/ru/companies/pt/articles/1117360/",
-                      "image":  null
+                      "image":  "https://habrastorage.org/extt/1c/d8/b0/1cd8b0d840a8d03d4f51cbe213f1bb38.png"
                   },
                   {
                       "topic":  "Наука и космос",
@@ -169,7 +169,7 @@
                       "summary":  "Семь новых снимков показывают, как телескоп может быстро обследовать небо в высоком разрешении. Их представили на ежегодной встрече Американского геофизического союза в Сан-Франциско.",
                       "source":  "NASA",
                       "link":  "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-                      "image":  null
+                      "image":  "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg"
                   },
                   {
                       "topic":  "Наука и космос",
@@ -177,7 +177,7 @@
                       "summary":  "Новый снимок показывает участок Млечного Пути, где находится массивная чёрная дыра. Это пример того, что телескоп сможет снимать в будущих обзорах в поиске планет.",
                       "source":  "NASA",
                       "link":  "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-                      "image":  null
+                      "image":  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=926\u0026h=1024\u0026fit=clip"
                   },
                   {
                       "topic":  "Спорт",
@@ -233,7 +233,7 @@
                       "summary":  "4 декабря вышла предварительная версия 42.23.0 RC2 для бета-ветки. Перед финальным релизом игроки могут протестировать изменения и сообщить о багах.",
                       "source":  "Project Zomboid (Steam)",
                       "link":  "https://store.steampowered.com/news/app/108600",
-                      "image":  null
+                      "image":  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497"
                   }
               ]
 }

@@ -4,23 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Новостная сводка</title>
-<meta name="description" content="Новости по политике, автомобилям, финансам, миру, технологиям, науке и спорту. Выпуски в 6:00 и 19:00 МСК.">
+<meta name="description" content="Главные новости по политике, финансам, миру, технологиям, науке, спорту и играм. Выпуски в 6:00 и 19:00 по Москве.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
-  <header class="hero">
+  <header class="masthead">
+    <div class="dateline">
+      <span id="today"></span>
+      <span>Выпуски в 6:00 и 19:00 МСК</span>
+    </div>
     <h1>Новостная сводка</h1>
-    <p>Главное за последние 12 часов. Выпуски в 6:00 и 19:00 по Москве.</p>
+    <p>Главное за последние 12 часов, без лишнего шума</p>
   </header>
 
-  <div class="banner" id="banner"></div>
+  <div class="banner evening" id="banner"></div>
 
   <div class="toolbar">
     <div class="chips" id="chips"></div>
     <div class="controls">
-      <input id="search" type="search" placeholder="Поиск по новостям">
-      <select id="issue"></select>
+      <input id="search" type="search" placeholder="Поиск по выпуску">
+      <select id="issue" aria-label="Выбор выпуска"></select>
     </div>
   </div>
 
@@ -33,6 +37,15 @@
 
 <script>
 (function () {
+  var COLORS = {
+    "Политика": "#b8322a",
+    "Финансы и бизнес": "#1f7a52",
+    "Мир": "#2a5ba8",
+    "Технологии и ИИ": "#6b3fc4",
+    "Наука и космос": "#0e7490",
+    "Спорт": "#c2650a",
+    "Компьютерные игры": "#b0245e"
+  };
   var state = { items: [], topic: "Все", query: "" };
   var grid = document.getElementById("grid");
   var chips = document.getElementById("chips");
@@ -41,11 +54,17 @@
   var footer = document.getElementById("footer");
   var banner = document.getElementById("banner");
 
+  document.getElementById("today").textContent = new Date().toLocaleDateString("ru-RU", {
+    weekday: "long", day: "numeric", month: "long", year: "numeric"
+  });
+
   function esc(s) {
     return String(s || "").replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+
+  function colorOf(topic) { return COLORS[topic] || "#444"; }
 
   function topicsOf(items) {
     var seen = [];
@@ -70,18 +89,22 @@
   }
 
   function card(item, index) {
-    var featured = index === 0 && state.topic === "Все" && !state.query;
-    var letter = esc((item.topic || "?").charAt(0));
-    var thumb = item.image
-      ? '<img src="' + esc(item.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.innerHTML=\'<div class=&quot;letter&quot;>' + letter + '</div>\'">'
-      : '<div class="letter">' + letter + "</div>";
+    var lead = index === 0 && state.topic === "Все" && !state.query;
+    var color = colorOf(item.topic);
+    var pic = item.image
+      ? '<img src="' + esc(item.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+      : "";
     return '' +
-      '<article class="card' + (featured ? " featured" : "") + '">' +
-        '<div class="thumb">' + thumb + '<span class="badge">' + esc(item.topic) + "</span></div>" +
+      '<article class="card' + (lead ? " lead" : "") + '" style="animation-delay:' + Math.min(index, 8) * 40 + 'ms">' +
+        '<div class="thumb" style="background:' + color + '">' +
+          '<div class="fallback">' + esc((item.topic || "?").charAt(0)) + "</div>" +
+          pic +
+          '<span class="tag" style="background:' + color + '">' + esc(item.topic) + "</span>" +
+        "</div>" +
         '<div class="body">' +
           "<h3>" + esc(item.title) + "</h3>" +
           "<p>" + esc(item.summary) + "</p>" +
-          '<div class="foot"><span>' + esc(item.source) + '</span><a href="' + esc(item.link) + '" target="_blank" rel="noopener">Читать →</a></div>' +
+          '<div class="foot"><span class="source">' + esc(item.source) + '</span><a href="' + esc(item.link) + '" target="_blank" rel="noopener">Читать →</a></div>' +
         "</div>" +
       "</article>";
   }
@@ -89,10 +112,22 @@
   function render() {
     var items = visibleItems();
     if (!items.length) {
-      grid.innerHTML = '<div class="empty">Ничего не найдено. Попробуйте другой запрос или тему.</div>';
+      grid.innerHTML = '<div class="empty">По этому запросу ничего нет.</div>';
       return;
     }
     grid.innerHTML = items.map(card).join("");
+  }
+
+  function renderBanner(issue) {
+    var isMorning = String(issue.id).indexOf("morning") >= 0;
+    banner.className = "banner " + (isMorning ? "morning" : "evening");
+    banner.innerHTML =
+      '<div class="banner-icon">' + (isMorning ? "☀️" : "🌙") + "</div>" +
+      '<div class="banner-text">' +
+        '<div class="banner-kicker">' + (isMorning ? "Утренний выпуск · 6:00 МСК" : "Вечерний выпуск · 19:00 МСК") + "</div>" +
+        '<div class="banner-title">' + esc(issue.label) + "</div>" +
+      "</div>" +
+      '<div class="banner-count">' + (issue.items || []).length + " новостей</div>";
   }
 
   chips.addEventListener("click", function (e) {
@@ -112,18 +147,6 @@
     loadIssue(issueSelect.value);
   });
 
-  function renderBanner(issue) {
-    var isMorning = String(issue.id).indexOf("morning") >= 0;
-    banner.className = "banner " + (isMorning ? "morning" : "evening");
-    banner.innerHTML =
-      '<div class="banner-icon">' + (isMorning ? "☀️" : "🌙") + "</div>" +
-      '<div class="banner-text">' +
-        '<div class="banner-kicker">' + (isMorning ? "Утренний выпуск · 6:00 МСК" : "Вечерний выпуск · 19:00 МСК") + "</div>" +
-        '<div class="banner-title">' + esc(issue.label) + "</div>" +
-      "</div>" +
-      '<div class="banner-count">' + (issue.items || []).length + " новостей</div>";
-  }
-
   function loadIssue(file) {
     grid.innerHTML = '<div class="empty">Загружаем выпуск…</div>';
     fetch(file, { cache: "no-cache" })
@@ -136,7 +159,7 @@
         search.value = "";
         renderChips();
         render();
-        footer.textContent = issue.label + " · обновлено " + new Date().toLocaleString("ru-RU");
+        footer.textContent = issue.label + " · страница открыта " + new Date().toLocaleString("ru-RU");
       })
       .catch(function () {
         grid.innerHTML = '<div class="empty">Не удалось загрузить выпуск.</div>';
