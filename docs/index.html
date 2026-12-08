@@ -125,7 +125,7 @@
       '<div class="banner-icon">' + (isMorning ? "☀️" : "🌙") + "</div>" +
       '<div class="banner-text">' +
         '<div class="banner-kicker">' + (isMorning ? "Утренний выпуск · 6:00 МСК" : "Вечерний выпуск · 19:00 МСК") + "</div>" +
-        '<div class="banner-title">' + esc(issue.label) + "</div>" +
+        '<div class="banner-title">' + esc(String(issue.label).replace(/^(Утренний|Вечерний) выпуск,?\s*/, "")) + "</div>" +
       "</div>" +
       '<div class="banner-count">' + (issue.items || []).length + " новостей</div>";
   }
