@@ -14,6 +14,8 @@
     <p>Главное за последние 12 часов. Выпуски в 6:00 и 19:00 по Москве.</p>
   </header>
 
+  <div class="banner" id="banner"></div>
+
   <div class="toolbar">
     <div class="chips" id="chips"></div>
     <div class="controls">
@@ -37,6 +39,7 @@
   var search = document.getElementById("search");
   var issueSelect = document.getElementById("issue");
   var footer = document.getElementById("footer");
+  var banner = document.getElementById("banner");
 
   function esc(s) {
     return String(s || "").replace(/[&<>"']/g, function (c) {
@@ -109,11 +112,24 @@
     loadIssue(issueSelect.value);
   });
 
+  function renderBanner(issue) {
+    var isMorning = String(issue.id).indexOf("morning") >= 0;
+    banner.className = "banner " + (isMorning ? "morning" : "evening");
+    banner.innerHTML =
+      '<div class="banner-icon">' + (isMorning ? "☀️" : "🌙") + "</div>" +
+      '<div class="banner-text">' +
+        '<div class="banner-kicker">' + (isMorning ? "Утренний выпуск · 6:00 МСК" : "Вечерний выпуск · 19:00 МСК") + "</div>" +
+        '<div class="banner-title">' + esc(issue.label) + "</div>" +
+      "</div>" +
+      '<div class="banner-count">' + (issue.items || []).length + " новостей</div>";
+  }
+
   function loadIssue(file) {
     grid.innerHTML = '<div class="empty">Загружаем выпуск…</div>';
     fetch(file, { cache: "no-cache" })
       .then(function (r) { return r.json(); })
       .then(function (issue) {
+        renderBanner(issue);
         state.items = issue.items || [];
         state.topic = "Все";
         state.query = "";

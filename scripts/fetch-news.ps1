@@ -4,8 +4,9 @@ $feeds = @(
   @{ topic = "Политика"; source = "BBC Русская служба"; url = "https://feeds.bbci.co.uk/russian/rss.xml" },
   @{ topic = "Политика"; source = "DW"; url = "https://rss.dw.com/rdf/rss-ru-all" },
   @{ topic = "Политика"; source = "Meduza"; url = "https://meduza.io/rss/all" },
-  @{ topic = "Автомобили"; source = "Колёса.ру"; url = "https://www.kolesa.ru/rss" },
-  @{ topic = "Автомобили"; source = "Carscoops"; url = "https://www.carscoops.com/feed/" },
+  @{ topic = "Компьютерные игры"; source = "7 Days to Die (Steam)"; url = "https://store.steampowered.com/feeds/news/app/251570/" },
+  @{ topic = "Компьютерные игры"; source = "Marvel Rivals (Steam)"; url = "https://store.steampowered.com/feeds/news/app/2767030/" },
+  @{ topic = "Компьютерные игры"; source = "Project Zomboid (Steam)"; url = "https://store.steampowered.com/feeds/news/app/108600/" },
   @{ topic = "Финансы и бизнес"; source = "РБК"; url = "https://rssexport.rbc.ru/rbcnews/news/30/full.rss" },
   @{ topic = "Финансы и бизнес"; source = "Ведомости"; url = "https://www.vedomosti.ru/rss/news" },
   @{ topic = "Финансы и бизнес"; source = "BBC Business"; url = "https://www.bbc.com/news/business/rss.xml" },
@@ -37,6 +38,7 @@ foreach ($f in $feeds) {
       $desc = $i.description
       if ($desc -is [System.Xml.XmlElement]) { $desc = $desc.InnerText }
       $desc = [string]$desc
+      $desc = $desc -replace 'System\.Xml\.XmlElement', ''
       $desc = [regex]::Replace($desc, '<[^>]+>', ' ')
       $desc = [regex]::Replace($desc, '\s+', ' ').Trim()
       if ($desc.Length -gt 400) { $desc = $desc.Substring(0, 400) + "…" }

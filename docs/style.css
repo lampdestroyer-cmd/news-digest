@@ -55,6 +55,62 @@ a:hover { text-decoration: underline; }
   color: var(--muted);
 }
 
+/* Баннер выпуска */
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  margin-bottom: 8px;
+}
+
+.banner.evening {
+  background: linear-gradient(120deg, #2b1f5c, #1b2a5e 60%, #17203f);
+  border-color: #3d3180;
+}
+
+.banner.morning {
+  background: linear-gradient(120deg, #5a3d12, #6b4b1a 60%, #3d2c12);
+  border-color: #7a5520;
+}
+
+.banner-icon {
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.banner-text { flex: 1; min-width: 0; }
+
+.banner-kicker {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.banner.evening .banner-kicker { color: #b9b0ff; }
+.banner.morning .banner-kicker { color: #ffd38a; }
+
+.banner-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.banner-count {
+  font-size: 0.9rem;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
 /* Панель управления */
 .toolbar {
   display: flex;
